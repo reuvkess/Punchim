@@ -5,4 +5,97 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity"/>
+    android:layoutDirection="ltr"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="40dp"
+        android:text="פאנצ'ים"
+        android:textColor="#40901D"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/btn_signout"
+        android:layout_width="57dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="28dp"
+        android:clickable="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="?attr/homeAsUpIndicator" />
+
+    <Button
+        android:id="@+id/s"
+        android:layout_width="151dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#76DCD2"
+        android:text="משחק אונליין"
+        android:textColor="#000000"
+        app:cornerRadius="5px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.788"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/s2" />
+
+    <Button
+        android:id="@+id/btn_lib"
+        android:layout_width="151dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="140dp"
+        android:backgroundTint="#DCDA76"
+        android:text="ספריית השירים"
+        android:textColor="#000000"
+        app:cornerRadius="5px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.153"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/s2"
+        android:layout_width="151dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="140dp"
+        android:backgroundTint="#DCDA76"
+        android:text="שיאים"
+        android:textColor="#000000"
+        app:cornerRadius="5px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.788"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/s4"
+        android:layout_width="151dp"
+        android:layout_height="135dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#76DCD2"
+        android:text="משחק אופליין"
+        android:textColor="#000000"
+        app:cornerRadius="5px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_lib" />
+
+    <Button
+        android:id="@+id/s6"
+        android:layout_width="151dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#80DC76"
+        android:text="שיתוף שירים"
+        android:textColor="#000000"
+        app:cornerRadius="5px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/s" />
+</androidx.constraintlayout.widget.ConstraintLayout>
