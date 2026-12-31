@@ -25,6 +25,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         });
         View btn_signout = findViewById(R.id.btn_signout);
         btn_signout.setOnClickListener(this);
+        Button btn_lib = findViewById(R.id.btn_lib);
+        btn_lib.setOnClickListener(this);
     }
 
     @Override
