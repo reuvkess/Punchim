@@ -76,7 +76,7 @@
         app:layout_constraintTop_toBottomOf="@+id/btn_lib" />
 
     <Button
-        android:id="@+id/s6"
+        android:id="@+id/btn_nfc_receive"
         android:layout_width="151dp"
         android:layout_height="135dp"
         android:layout_marginTop="8dp"

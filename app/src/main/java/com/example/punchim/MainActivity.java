@@ -31,6 +31,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         btn_lib.setOnClickListener(this);
         Button btn_records = findViewById(R.id.btn_records);
         btn_records.setOnClickListener(this);
+        Button btn_nfc = findViewById(R.id.btn_nfc_receive);
+        btn_nfc.setOnClickListener(this);
     }
 
     @Override
@@ -51,5 +53,10 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             final AlertDialog signupDialog = builder.create();
             signupDialog.show();
         }
+        if (view.getId()==R.id.btn_nfc_receive) {
+            Intent intent = new Intent(this, ReceiveNFC.class);
+            startActivity(intent);
+        }
+
     }
 }
