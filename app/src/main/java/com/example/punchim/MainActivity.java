@@ -33,6 +33,10 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         btn_records.setOnClickListener(this);
         Button btn_nfc = findViewById(R.id.btn_nfc_receive);
         btn_nfc.setOnClickListener(this);
+        Button btn_online = findViewById(R.id.btn_online);
+        btn_online.setOnClickListener(this);
+        Button btn_offline = findViewById(R.id.btn_offline);
+        btn_offline.setOnClickListener(this);
     }
 
     @Override
@@ -57,6 +61,14 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             Intent intent = new Intent(this, ReceiveNFC.class);
             startActivity(intent);
         }
-
+        if (view.getId()==R.id.btn_online) {
+            Intent intent = new Intent(this, OnlineLobby.class);
+            startActivity(intent);
+        }
+        if (view.getId()==R.id.btn_offline) {
+            Intent intent = new Intent(this, OfflineGame.class);
+            startActivity(intent);
+        }
     }
+
 }
