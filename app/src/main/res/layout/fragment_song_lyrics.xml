@@ -11,10 +11,12 @@
         android:layout_height="wrap_content"
         android:text="סמוראי / רביד פלוטניק"
         android:textSize="24sp" />
+
     <TextView
         android:id="@+id/textView3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginRight="12px"
         android:text="@string/example_lyrics_text" />
 
 
