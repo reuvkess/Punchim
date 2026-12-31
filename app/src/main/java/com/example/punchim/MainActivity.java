@@ -33,5 +33,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             Intent intent = new Intent(this, Login.class);
             startActivity(intent);
         }
+        if (view.getId()==R.id.btn_lib) {
+            Intent intent = new Intent(this, Library.class);
+            startActivity(intent);
+        }
     }
 }
