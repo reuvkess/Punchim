@@ -31,6 +31,13 @@ public class Library extends AppCompatActivity {
         songs.add(new Song("Song 4", "Artist 4", "Album 4"));
         songs.add(new Song("Song 5", "Artist 5", "Album 5"));
         songs.add(new Song("Song 6", "Artist 6", "Album 6"));
+        songs.add(new Song("Song 7", "Artist 7", "Album 7"));
+        songs.add(new Song("Song 8", "Artist 8", "Album 8"));
+        songs.add(new Song("Song 9", "Artist 9", "Album 9"));
+        songs.add(new Song("Song 10", "Artist 10", "Album 10"));
+        songs.add(new Song("Song 11", "Artist 11", "Album 11"));
+        songs.add(new Song("Song 12", "Artist 12", "Album 12"));
+
         LibraryAdapter adapter = new LibraryAdapter(songs);
         RecyclerView recyclerView = findViewById(R.id.songsRecyclerView);
         recyclerView.setAdapter(adapter);

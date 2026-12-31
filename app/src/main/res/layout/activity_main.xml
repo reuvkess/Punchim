@@ -32,7 +32,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.788"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/s2" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_records" />
 
     <Button
         android:id="@+id/btn_lib"
@@ -49,12 +49,12 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
-        android:id="@+id/s2"
+        android:id="@+id/btn_records"
         android:layout_width="151dp"
         android:layout_height="135dp"
         android:layout_marginTop="140dp"
         android:backgroundTint="#DCDA76"
-        android:text="שיאים"
+        android:text="שיא"
         android:textColor="#000000"
         app:cornerRadius="5px"
         app:layout_constraintEnd_toEndOf="parent"

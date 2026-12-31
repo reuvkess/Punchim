@@ -2,10 +2,12 @@ package com.example.punchim;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -27,6 +29,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         btn_signout.setOnClickListener(this);
         Button btn_lib = findViewById(R.id.btn_lib);
         btn_lib.setOnClickListener(this);
+        Button btn_records = findViewById(R.id.btn_records);
+        btn_records.setOnClickListener(this);
     }
 
     @Override
@@ -38,6 +42,14 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         if (view.getId()==R.id.btn_lib) {
             Intent intent = new Intent(this, Library.class);
             startActivity(intent);
+        }
+        if (view.getId()==R.id.btn_records) {
+            AlertDialog.Builder builder = new AlertDialog.Builder(this);
+            LayoutInflater inflater = getLayoutInflater();
+            View signupDialogView = inflater.inflate(R.layout.dialog_records, null);
+            builder.setView(signupDialogView);
+            final AlertDialog signupDialog = builder.create();
+            signupDialog.show();
         }
     }
 }
